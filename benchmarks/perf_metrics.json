@@ -1,12 +1,12 @@
 {
   "benchmarks": {
-    "slugify_10k_ops_sec": 125454.9562,
-    "sha256_throughput_mb_s": 156.1543,
-    "rate_limiter_latency_us": 1.2733
+    "slugify_10k_ops_sec": 126559.9753,
+    "sha256_throughput_mb_s": 157.3794,
+    "rate_limiter_latency_us": 1.2758
   },
   "status": "passing",
   "quality_index": 99.1,
   "last_evaluated": "2026-12-06T13:07:24Z",
-  "evaluation_cycle": 5662,
-  "telemetry_signature": "45edbd482308"
+  "evaluation_cycle": 5663,
+  "telemetry_signature": "ff9590920e76"
 }
